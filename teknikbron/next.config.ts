@@ -8,9 +8,9 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   images: {
-    // Photos come from the Unsplash CDN, which resizes them itself (see the loader).
-    loader: "custom",
-    loaderFile: "./src/lib/image-loader.ts",
+    formats: ["image/avif", "image/webp"],
+    // Illustrative photos come from the Unsplash CDN (see src/content/images.ts).
+    remotePatterns: [{ protocol: "https", hostname: "images.unsplash.com" }],
   },
 };
 
