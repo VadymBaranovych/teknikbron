@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "defaultTitle": "Teknikbron – Knowledge without borders",
+    "titleTemplate": "%s · Teknikbron",
+    "description": "Teknikbron is a proposed Swedish organization for professional IT seminars, software engineering workshops, technology conferences and international knowledge exchange.",
+    "ogAlt": "Teknikbron – Knowledge without borders"
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "mainNav": "Main navigation",
+    "footerNav": "Footer navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageSwitcher": "Choose language",
+    "homeLink": "Teknikbron – go to homepage",
+    "topicsTicker": "Topics we work with",
+    "slideshow": "Slideshow of conference settings"
+  },
+  "languages": {
+    "sv": "Svenska",
+    "en": "English",
+    "uk": "Українська"
+  },
+  "demo": {
+    "label": "Demonstration website",
+    "badge": "Placeholder",
+    "profileBadge": "Demo profile",
+    "preliminary": "Preliminary",
+    "notice": "This is a demonstration website for a proposed concept. Events, speakers, partners and contact details are placeholders and have not been confirmed.",
+    "formNotice": "Demo form: no data is sent or stored.",
+    "previewLocale": "The Ukrainian version is a preview only and is not indexed by search engines."
+  },
+  "utility": {
+    "location": "Stockholm, Sweden · location not finalised",
+    "tagline": "Knowledge without borders."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About us",
+    "events": "Events",
+    "focus": "Focus areas",
+    "experts": "Experts",
+    "news": "News",
+    "contact": "Contact",
+    "privacy": "Privacy policy",
+    "cta": "Upcoming events"
+  },
+  "common": {
+    "backTo": "Back to {page}",
+    "minutesRead": "{minutes} min read"
+  },
+  "hero": {
+    "eyebrow": "Knowledge without borders.",
+    "titleLine1": "Technology connects.",
+    "titleLine2": "Knowledge transforms.",
+    "lead": "Teknikbron is a proposed Swedish organization bringing engineers, developers and technical leaders together through seminars, workshops and conferences – with an outward-looking, international perspective.",
+    "primaryCta": "See upcoming events",
+    "secondaryCta": "About Teknikbron",
+    "formats": "Seminars · Workshops · Conferences",
+    "nextEvent": "Next event",
+    "countdown": "{days, plural, one {# day to go} other {# days to go}}"
+  },
+  "aboutSection": {
+    "eyebrow": "About Teknikbron",
+    "title": "A bridge between people, knowledge and countries.",
+    "body1": "Teknikbron is envisioned as an independent meeting place for professional technical development. We want to create settings where experienced practitioners share what truly works – and what doesn't.",
+    "body2": "The organization is at an early stage. This website presents the proposed direction; formal registration, partnerships and programmes have not yet been finalised.",
+    "stat1Value": "6",
+    "stat1Label": "focus areas",
+    "stat2Value": "4",
+    "stat2Label": "event formats",
+    "stat3Value": "2",
+    "stat3Label": "working languages",
+    "cta": "Read about our mission"
+  },
+  "focus": {
+    "eyebrow": "Focus areas",
+    "title": "Six areas where knowledge makes a difference.",
+    "lead": "The programme is built around areas where shared experience has the greatest impact on individuals, teams and organizations."
+  },
+  "events": {
+    "eyebrow": "Events",
+    "title": "Upcoming events",
+    "lead": "A preliminary programme of conferences, workshops and seminars. Dates and venues will be confirmed later.",
+    "viewAll": "All events",
+    "pageTitle": "Events",
+    "pageLead": "Conferences, workshops, seminars and roundtables on software engineering, architecture, AI, security and leadership.",
+    "pageNotice": "The programme is preliminary. No venues have been booked and no speakers have been confirmed.",
+    "count": "{count, plural, one {# event} other {# events}}",
+    "empty": "No events are planned at the moment.",
+    "formats": {
+      "conference": "Conference",
+      "workshop": "Workshop",
+      "seminar": "Seminar",
+      "roundtable": "Roundtable"
+    },
+    "days": "{count, plural, one {# day} other {# days}}",
+    "deadlineShort": "Register by {date}",
+    "priceFrom": "From {price}",
+    "calendarTitle": "Calendar",
+    "calendarLead": "All planned events at a glance. Select an event for its programme, prices and practical information.",
+    "colDate": "Date",
+    "colEvent": "Event",
+    "colCity": "City",
+    "colLanguage": "Language",
+    "colDeadline": "Register by",
+    "colPrice": "Price"
+  },
+  "eventDetail": {
+    "about": "About the event",
+    "topics": "Topics",
+    "agenda": "Agenda",
+    "agendaNote": "Preliminary agenda – times and content may change.",
+    "speakers": "Speakers",
+    "speakersNote": "Profiles shown are demonstration examples. No speakers have been confirmed.",
+    "details": "Details",
+    "date": "Date",
+    "time": "Time",
+    "city": "City",
+    "venue": "Venue",
+    "language": "Language",
+    "capacity": "Places",
+    "capacityValue": "Approx. {count}",
+    "focusAreas": "Focus areas",
+    "registration": "Registration",
+    "registrationLead": "Register your interest and we will contact you once the programme is confirmed.",
+    "otherEvents": "More events",
+    "duration": "Duration",
+    "level": "Level",
+    "levels": {
+      "all": "All levels",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "deadline": "Registration deadline",
+    "price": "Price",
+    "onThisPage": "On this page",
+    "audience": "Who is it for?",
+    "outcomes": "What you will take away",
+    "dayLabel": "Day {number}",
+    "pricing": "Prices",
+    "pricingNote": "Preliminary prices excluding VAT. Ticket sales open once the event is confirmed.",
+    "practical": "Practical information",
+    "gettingThere": "Location and travel",
+    "included": "Included",
+    "prerequisites": "Preparation",
+    "faq": "Frequently asked questions"
+  },
+  "exchange": {
+    "eyebrow": "International knowledge exchange",
+    "title": "Knowledge without borders.",
+    "lead": "Teknikbron aims to connect Swedish technical communities with colleagues in other countries – through joint programmes, guest speakers and long-term networks.",
+    "point1Title": "Joint programmes",
+    "point1Body": "Events planned together with organizations in other countries.",
+    "point2Title": "Two working languages",
+    "point2Body": "Swedish and English, so both local and international participants feel welcome.",
+    "point3Title": "Long-term relationships",
+    "point3Body": "Recurring meetings that build networks lasting longer than a single conference day.",
+    "note": "No international partnerships have been established yet."
+  },
+  "experts": {
+    "eyebrow": "Experts and speakers",
+    "title": "Voices from practice.",
+    "lead": "Teknikbron aims to feature experienced practitioners in every focus area.",
+    "notice": "The profiles below are demonstration examples and do not depict real people. They will be replaced once speakers are confirmed.",
+    "viewAll": "All experts",
+    "pageTitle": "Experts and speakers",
+    "pageLead": "We are looking for practitioners who want to share experience from real projects and organizations.",
+    "becomeSpeakerTitle": "Would you like to speak at Teknikbron?",
+    "becomeSpeakerBody": "We are interested in experience from real projects – successes as well as mistakes. Get in touch with a short proposal.",
+    "becomeSpeakerCta": "Propose a talk"
+  },
+  "news": {
+    "eyebrow": "News and insights",
+    "title": "Perspectives on technology and knowledge.",
+    "viewAll": "All articles",
+    "pageTitle": "News and insights",
+    "pageLead": "Articles and perspectives from the Teknikbron editorial team on software engineering, architecture, security and international collaboration.",
+    "featured": "Featured",
+    "categories": {
+      "insight": "Insight",
+      "engineering": "Engineering",
+      "community": "Community",
+      "security": "Security"
+    }
+  },
+  "article": {
+    "published": "Published",
+    "author": "Author",
+    "category": "Category",
+    "readingTime": "Reading time",
+    "related": "Related articles",
+    "conceptNote": "This article describes Teknikbron's proposed ideas and was written for demonstration purposes."
+  },
+  "newsletter": {
+    "eyebrow": "Newsletter",
+    "title": "Follow Teknikbron from the start.",
+    "lead": "Be the first to know when the programme is confirmed and registration opens. At most one email a month.",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "name@company.com",
+    "consent": "I agree that Teknikbron may process my email address in accordance with the privacy policy.",
+    "submit": "Subscribe",
+    "success": "Thank you! In the live version you would now receive a confirmation email. This is a demo form and nothing has been sent."
+  },
+  "contactSection": {
+    "eyebrow": "Contact",
+    "title": "Let's build bridges together.",
+    "lead": "Interested in speaking, collaborating or attending? We would love to hear from you.",
+    "cta": "Go to contact page"
+  },
+  "contact": {
+    "pageTitle": "Contact",
+    "pageLead": "Questions about events, partnerships or speaking at Teknikbron? Send us a message.",
+    "details": "Contact details",
+    "email": "Email",
+    "press": "Press",
+    "phone": "Phone",
+    "location": "Location",
+    "address": "Address",
+    "registration": "Registration",
+    "detailsNotice": "All contact details are placeholders and are not yet in use.",
+    "formTitle": "Send a message"
+  },
+  "forms": {
+    "name": "Name",
+    "email": "Email",
+    "organization": "Organization",
+    "optional": "optional",
+    "subject": "Subject",
+    "subjectPlaceholder": "Choose a subject",
+    "subjects": {
+      "general": "General enquiry",
+      "events": "Events",
+      "speaking": "Speaking",
+      "partnership": "Partnership",
+      "press": "Press"
+    },
+    "message": "Message",
+    "consent": "I agree that my details may be processed in accordance with the privacy policy.",
+    "privacyLink": "Read the privacy policy",
+    "submit": "Send message",
+    "submitting": "Sending …",
+    "registerSubmit": "Register interest",
+    "required": "required",
+    "errorSummary": "The form contains {count, plural, one {# error} other {# errors}}. Please correct and try again.",
+    "contactSuccess": "Thank you for your message! This is a demo form – nothing has been sent. See the README for how to connect a real form backend.",
+    "registerSuccess": "Thank you for your interest! This is a demonstration – no registration has been recorded.",
+    "errors": {
+      "required": "This field is required.",
+      "email": "Enter a valid email address, for example name@company.com.",
+      "minMessage": "The message must be at least {min} characters.",
+      "maxLength": "Maximum {max} characters.",
+      "consent": "You need to accept the privacy policy to continue.",
+      "subject": "Please choose a subject."
+    },
+    "submitError": "Something went wrong and the message could not be sent. Please try again later.",
+    "liveSuccess": "Thank you! We have received your details."
+  },
+  "aboutPage": {
+    "title": "About Teknikbron",
+    "lead": "A proposal for a Swedish organization dedicated to professional technical knowledge sharing – rooted locally, oriented internationally.",
+    "missionEyebrow": "Mission",
+    "missionTitle": "Making experience accessible.",
+    "missionBody1": "Teknikbron's proposed mission is to create meeting places where engineers, developers and technical leaders can learn from one another – regardless of organization or country.",
+    "missionBody2": "We believe the most valuable insights come from those who have built, run and changed real systems. Our role is to create the settings where those insights can be shared.",
+    "valuesEyebrow": "Values",
+    "valuesTitle": "What we want to stand for.",
+    "values": {
+      "openness": {
+        "title": "Openness",
+        "body": "We share both successes and mistakes. Honesty leads to better learning."
+      },
+      "quality": {
+        "title": "Quality",
+        "body": "Content is chosen for relevance and substance, not for its sales value."
+      },
+      "inclusion": {
+        "title": "Inclusion",
+        "body": "Two working languages and accessible formats, so more people can take part."
+      },
+      "independence": {
+        "title": "Independence",
+        "body": "The programme is driven by participants' needs, not by individual vendors."
+      }
+    },
+    "formatsEyebrow": "Formats",
+    "formatsTitle": "Four ways to meet.",
+    "formats": {
+      "conference": "Full days with a broad audience, talks and panels.",
+      "workshop": "Smaller groups working hands-on with a concrete problem.",
+      "seminar": "Shorter deep-dives in the afternoon or evening.",
+      "roundtable": "Structured conversations between experienced leaders and practitioners."
+    },
+    "statusEyebrow": "Status",
+    "statusTitle": "Where we are today.",
+    "statusBody": "Teknikbron is not yet a registered organization. The following steps remain before activities can begin:",
+    "statusSteps": {
+      "step1": "Formal registration of the organization",
+      "step2": "Confirmation of venues and dates",
+      "step3": "Invitation and confirmation of speakers",
+      "step4": "Building partnerships in Sweden and internationally"
+    }
+  },
+  "privacyPage": {
+    "title": "Privacy policy",
+    "lead": "How Teknikbron would handle personal data.",
+    "draftNotice": "This is a draft for demonstration purposes. The policy must be reviewed by a lawyer and adapted to the actual organization before publication.",
+    "updated": "Last updated",
+    "sections": {
+      "controller": {
+        "title": "Data controller",
+        "body": "The data controller will be the legal entity operating Teknikbron once the organization has been registered. Contact details will be published here at that time."
+      },
+      "data": {
+        "title": "What data we process",
+        "body": "When you contact us, subscribe to the newsletter or register interest in an event, we process the information you provide: name, email address, organization and your message."
+      },
+      "purpose": {
+        "title": "Purpose and legal basis",
+        "body": "The data is used to answer enquiries, administer events and send newsletters. The legal basis is consent or legitimate interest under the General Data Protection Regulation (GDPR)."
+      },
+      "retention": {
+        "title": "Retention",
+        "body": "Data is not kept longer than necessary for its purpose. Subscriptions can be cancelled at any time."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "body": "In its current version the website uses no cookies and no tracking. If analytics tools are added, this policy will be updated and consent will be requested."
+      },
+      "demo": {
+        "title": "The demonstration version",
+        "body": "In this demonstration version no form data is sent or stored. The forms only validate input in the browser."
+      },
+      "rights": {
+        "title": "Your rights",
+        "body": "You have the right to request access to, correction or erasure of your data, to object to processing, and to lodge a complaint with the Swedish Authority for Privacy Protection (IMY)."
+      }
+    }
+  },
+  "footer": {
+    "about": "Teknikbron is a proposed concept for professional IT seminars, workshops and technology conferences with international knowledge exchange.",
+    "navigate": "Navigate",
+    "focus": "Focus areas",
+    "contact": "Contact",
+    "language": "Language",
+    "copyright": "© {year} Teknikbron. Demonstration website.",
+    "placeholderNote": "Contact details are placeholders.",
+    "backToTop": "Back to top",
+    "photoCredit": "Photos: Unsplash"
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "Page not found.",
+    "body": "The page you are looking for does not exist or has been moved.",
+    "cta": "Go to homepage"
+  },
+  "dayStrip": {
+    "eyebrow": "A day with Teknikbron",
+    "title": "What a conference day could look like.",
+    "lead": "From morning coffee to the evening reception – a day full of knowledge, conversation and new contacts.",
+    "note": "Illustrative photos from Unsplash. They do not show Teknikbron's own events.",
+    "steps": {
+      "s1": {
+        "time": "08:30",
+        "title": "Registration and breakfast",
+        "body": "Pick up your badge, grab a coffee and meet the first colleagues of the day."
+      },
+      "s2": {
+        "time": "09:15",
+        "title": "Opening keynote",
+        "body": "An experienced practitioner sets the theme of the day on the main stage."
+      },
+      "s3": {
+        "time": "10:30",
+        "title": "Talks and panels",
+        "body": "Case studies and conversations where mistakes get as much room as successes."
+      },
+      "s4": {
+        "time": "12:15",
+        "title": "Lunch and networking",
+        "body": "Long tables and plenty of time to talk between sessions."
+      },
+      "s5": {
+        "time": "13:30",
+        "title": "Small-group workshops",
+        "body": "Hands-on work at the whiteboard on your own and shared problems."
+      },
+      "s6": {
+        "time": "17:00",
+        "title": "Evening reception",
+        "body": "The day ends in a relaxed setting where new collaborations begin."
+      }
+    }
+  },
+  "formatsSection": {
+    "eyebrow": "Formats",
+    "title": "Four ways to meet.",
+    "lead": "Each format has its own rhythm – from big stages to conversations around a table.",
+    "cta": "See events"
+  },
+  "credits": {
+    "title": "Photos",
+    "body": "The photographs on this website are illustrative images from Unsplash, used under the Unsplash License. They do not show Teknikbron's own events and will be replaced with our own photos once events have taken place.",
+    "by": "Photo: {name}"
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "defaultTitle": "Teknikbron – Kunskap utan gränser",
+    "titleTemplate": "%s · Teknikbron",
+    "description": "Teknikbron är en föreslagen svensk organisation för IT-seminarier, workshops i mjukvaruutveckling, teknikkonferenser och internationellt kunskapsutbyte.",
+    "ogAlt": "Teknikbron – Kunskap utan gränser"
+  },
+  "a11y": {
+    "skipToContent": "Hoppa till huvudinnehållet",
+    "mainNav": "Huvudnavigering",
+    "footerNav": "Sidfotsnavigering",
+    "openMenu": "Öppna meny",
+    "closeMenu": "Stäng meny",
+    "languageSwitcher": "Välj språk",
+    "homeLink": "Teknikbron – till startsidan",
+    "topicsTicker": "Ämnen vi arbetar med",
+    "slideshow": "Bildspel från konferensmiljöer"
+  },
+  "languages": {
+    "sv": "Svenska",
+    "en": "English",
+    "uk": "Українська"
+  },
+  "demo": {
+    "label": "Demonstrationswebbplats",
+    "badge": "Platshållare",
+    "profileBadge": "Demoprofil",
+    "preliminary": "Preliminärt",
+    "notice": "Detta är en demonstrationswebbplats för ett föreslaget koncept. Evenemang, talare, partner och kontaktuppgifter är platshållare och inte bekräftade.",
+    "formNotice": "Demoformulär: inga uppgifter skickas eller lagras.",
+    "previewLocale": "Den ukrainska versionen är endast en förhandsvisning och indexeras inte av sökmotorer."
+  },
+  "utility": {
+    "location": "Stockholm, Sverige · plats ej fastställd",
+    "tagline": "Kunskap utan gränser."
+  },
+  "nav": {
+    "home": "Start",
+    "about": "Om oss",
+    "events": "Evenemang",
+    "focus": "Fokusområden",
+    "experts": "Experter",
+    "news": "Nyheter",
+    "contact": "Kontakt",
+    "privacy": "Integritetspolicy",
+    "cta": "Kommande evenemang"
+  },
+  "common": {
+    "backTo": "Tillbaka till {page}",
+    "minutesRead": "{minutes} min läsning"
+  },
+  "hero": {
+    "eyebrow": "Kunskap utan gränser.",
+    "titleLine1": "Teknik förenar.",
+    "titleLine2": "Kunskap förändrar.",
+    "lead": "Teknikbron är en föreslagen svensk organisation som samlar ingenjörer, utvecklare och tekniska ledare kring seminarier, workshops och konferenser – med blicken riktad mot omvärlden.",
+    "primaryCta": "Se kommande evenemang",
+    "secondaryCta": "Om Teknikbron",
+    "formats": "Seminarier · Workshops · Konferenser",
+    "nextEvent": "Nästa evenemang",
+    "countdown": "{days, plural, one {# dag kvar} other {# dagar kvar}}"
+  },
+  "aboutSection": {
+    "eyebrow": "Om Teknikbron",
+    "title": "En bro mellan människor, kunskap och länder.",
+    "body1": "Teknikbron är tänkt som en oberoende mötesplats för professionell teknisk kompetensutveckling. Vi vill skapa sammanhang där erfarna praktiker delar det som verkligen fungerar – och det som inte gör det.",
+    "body2": "Organisationen är i ett tidigt skede. Den här webbplatsen visar den föreslagna inriktningen; formell registrering, partnerskap och program är ännu inte fastställda.",
+    "stat1Value": "6",
+    "stat1Label": "fokusområden",
+    "stat2Value": "4",
+    "stat2Label": "eventformat",
+    "stat3Value": "2",
+    "stat3Label": "arbetsspråk",
+    "cta": "Läs om vårt uppdrag"
+  },
+  "focus": {
+    "eyebrow": "Fokusområden",
+    "title": "Sex områden där kunskap gör skillnad.",
+    "lead": "Programmet byggs kring områden där erfarenhetsutbyte har störst effekt för individer, team och organisationer."
+  },
+  "events": {
+    "eyebrow": "Evenemang",
+    "title": "Kommande evenemang",
+    "lead": "Ett preliminärt program med konferenser, workshops och seminarier. Datum och lokaler bekräftas senare.",
+    "viewAll": "Alla evenemang",
+    "pageTitle": "Evenemang",
+    "pageLead": "Konferenser, workshops, seminarier och rundabordssamtal inom mjukvaruutveckling, arkitektur, AI, säkerhet och ledarskap.",
+    "pageNotice": "Programmet är preliminärt. Inga lokaler är bokade och inga talare är bekräftade.",
+    "count": "{count, plural, one {# evenemang} other {# evenemang}}",
+    "empty": "Inga evenemang är planerade just nu.",
+    "formats": {
+      "conference": "Konferens",
+      "workshop": "Workshop",
+      "seminar": "Seminarium",
+      "roundtable": "Rundabordssamtal"
+    },
+    "days": "{count, plural, one {# dag} other {# dagar}}",
+    "deadlineShort": "Sista anmälan {date}",
+    "priceFrom": "Från {price}",
+    "calendarTitle": "Kalender",
+    "calendarLead": "Alla planerade evenemang i översikt. Klicka på ett evenemang för program, priser och praktisk information.",
+    "colDate": "Datum",
+    "colEvent": "Evenemang",
+    "colCity": "Ort",
+    "colLanguage": "Språk",
+    "colDeadline": "Sista anmälan",
+    "colPrice": "Pris"
+  },
+  "eventDetail": {
+    "about": "Om evenemanget",
+    "topics": "Ämnen",
+    "agenda": "Program",
+    "agendaNote": "Preliminärt program – tider och innehåll kan ändras.",
+    "speakers": "Talare",
+    "speakersNote": "Visade profiler är demonstrationsexempel. Inga talare är bekräftade.",
+    "details": "Detaljer",
+    "date": "Datum",
+    "time": "Tid",
+    "city": "Ort",
+    "venue": "Lokal",
+    "language": "Språk",
+    "capacity": "Platser",
+    "capacityValue": "Cirka {count}",
+    "focusAreas": "Fokusområden",
+    "registration": "Anmälan",
+    "registrationLead": "Anmäl ditt intresse så kontaktar vi dig när programmet är bekräftat.",
+    "otherEvents": "Fler evenemang",
+    "duration": "Längd",
+    "level": "Nivå",
+    "levels": {
+      "all": "Alla nivåer",
+      "intermediate": "Medel",
+      "advanced": "Avancerad"
+    },
+    "deadline": "Sista anmälan",
+    "price": "Pris",
+    "onThisPage": "På den här sidan",
+    "audience": "Vem passar det för?",
+    "outcomes": "Det här tar du med dig",
+    "dayLabel": "Dag {number}",
+    "pricing": "Priser",
+    "pricingNote": "Preliminära priser exklusive moms. Biljettförsäljningen öppnar när evenemanget är bekräftat.",
+    "practical": "Praktisk information",
+    "gettingThere": "Plats och resa",
+    "included": "Ingår",
+    "prerequisites": "Förberedelser",
+    "faq": "Vanliga frågor"
+  },
+  "exchange": {
+    "eyebrow": "Internationellt kunskapsutbyte",
+    "title": "Kunskap utan gränser.",
+    "lead": "Teknikbron vill koppla samman svenska tekniska miljöer med kollegor i andra länder – genom gemensamma program, gästtalare och långsiktiga nätverk.",
+    "point1Title": "Gemensamma program",
+    "point1Body": "Evenemang som planeras tillsammans med organisationer i andra länder.",
+    "point2Title": "Två arbetsspråk",
+    "point2Body": "Svenska och engelska, så att både lokala och internationella deltagare känner sig välkomna.",
+    "point3Title": "Långsiktiga relationer",
+    "point3Body": "Återkommande träffar som bygger nätverk som varar längre än en konferensdag.",
+    "note": "Inga internationella partnerskap är ännu ingångna."
+  },
+  "experts": {
+    "eyebrow": "Experter och talare",
+    "title": "Röster från praktiken.",
+    "lead": "Teknikbron vill lyfta erfarna praktiker inom varje fokusområde.",
+    "notice": "Profilerna nedan är demonstrationsexempel och föreställer inga verkliga personer. De ersätts när talare har bekräftats.",
+    "viewAll": "Alla experter",
+    "pageTitle": "Experter och talare",
+    "pageLead": "Vi söker praktiker som vill dela erfarenheter från verkliga projekt och organisationer.",
+    "becomeSpeakerTitle": "Vill du tala hos Teknikbron?",
+    "becomeSpeakerBody": "Vi är intresserade av erfarenheter från verkliga projekt – framgångar såväl som misstag. Hör av dig med ett kort förslag.",
+    "becomeSpeakerCta": "Föreslå ett föredrag"
+  },
+  "news": {
+    "eyebrow": "Nyheter och insikter",
+    "title": "Perspektiv på teknik och kunskap.",
+    "viewAll": "Alla artiklar",
+    "pageTitle": "Nyheter och insikter",
+    "pageLead": "Artiklar och perspektiv från Teknikbrons redaktion om mjukvaruutveckling, arkitektur, säkerhet och internationellt samarbete.",
+    "featured": "Utvald",
+    "categories": {
+      "insight": "Insikt",
+      "engineering": "Ingenjörskap",
+      "community": "Community",
+      "security": "Säkerhet"
+    }
+  },
+  "article": {
+    "published": "Publicerad",
+    "author": "Författare",
+    "category": "Kategori",
+    "readingTime": "Lästid",
+    "related": "Relaterade artiklar",
+    "conceptNote": "Artikeln beskriver Teknikbrons föreslagna idéer och är skriven för demonstrationsändamål."
+  },
+  "newsletter": {
+    "eyebrow": "Nyhetsbrev",
+    "title": "Följ Teknikbron från början.",
+    "lead": "Få besked när programmet bekräftas och anmälan öppnar. Högst ett utskick i månaden.",
+    "emailLabel": "E-postadress",
+    "emailPlaceholder": "namn@foretag.se",
+    "consent": "Jag godkänner att Teknikbron behandlar min e-postadress enligt integritetspolicyn.",
+    "submit": "Prenumerera",
+    "success": "Tack! I den riktiga versionen skulle du nu få ett bekräftelsemejl. Detta är ett demoformulär och ingenting har skickats."
+  },
+  "contactSection": {
+    "eyebrow": "Kontakt",
+    "title": "Låt oss bygga broar tillsammans.",
+    "lead": "Är du intresserad av att tala, samarbeta eller delta? Vi vill gärna höra från dig.",
+    "cta": "Till kontaktsidan"
+  },
+  "contact": {
+    "pageTitle": "Kontakt",
+    "pageLead": "Frågor om evenemang, samarbeten eller att tala hos Teknikbron? Skicka ett meddelande.",
+    "details": "Kontaktuppgifter",
+    "email": "E-post",
+    "press": "Press",
+    "phone": "Telefon",
+    "location": "Plats",
+    "address": "Adress",
+    "registration": "Registrering",
+    "detailsNotice": "Alla kontaktuppgifter är platshållare och fungerar inte ännu.",
+    "formTitle": "Skicka ett meddelande"
+  },
+  "forms": {
+    "name": "Namn",
+    "email": "E-post",
+    "organization": "Organisation",
+    "optional": "valfritt",
+    "subject": "Ämne",
+    "subjectPlaceholder": "Välj ämne",
+    "subjects": {
+      "general": "Allmän fråga",
+      "events": "Evenemang",
+      "speaking": "Tala hos oss",
+      "partnership": "Samarbete",
+      "press": "Press"
+    },
+    "message": "Meddelande",
+    "consent": "Jag godkänner att mina uppgifter behandlas enligt integritetspolicyn.",
+    "privacyLink": "Läs integritetspolicyn",
+    "submit": "Skicka meddelande",
+    "submitting": "Skickar …",
+    "registerSubmit": "Anmäl intresse",
+    "required": "obligatoriskt",
+    "errorSummary": "Formuläret innehåller {count, plural, one {# fel} other {# fel}}. Rätta till och försök igen.",
+    "contactSuccess": "Tack för ditt meddelande! Detta är ett demoformulär – ingenting har skickats. Se README för hur ett riktigt formulär kopplas in.",
+    "registerSuccess": "Tack för ditt intresse! Detta är en demonstration – ingen anmälan har registrerats.",
+    "errors": {
+      "required": "Fältet är obligatoriskt.",
+      "email": "Ange en giltig e-postadress, till exempel namn@foretag.se.",
+      "minMessage": "Meddelandet behöver vara minst {min} tecken.",
+      "maxLength": "Högst {max} tecken.",
+      "consent": "Du behöver godkänna integritetspolicyn för att fortsätta.",
+      "subject": "Välj ett ämne."
+    },
+    "submitError": "Något gick fel och meddelandet kunde inte skickas. Försök igen senare.",
+    "liveSuccess": "Tack! Vi har tagit emot dina uppgifter."
+  },
+  "aboutPage": {
+    "title": "Om Teknikbron",
+    "lead": "Ett förslag till en svensk organisation för professionell teknisk kunskapsdelning – lokalt förankrad och internationellt orienterad.",
+    "missionEyebrow": "Uppdrag",
+    "missionTitle": "Att göra erfarenhet tillgänglig.",
+    "missionBody1": "Teknikbrons föreslagna uppdrag är att skapa mötesplatser där ingenjörer, utvecklare och tekniska ledare kan lära av varandra – oavsett organisation eller land.",
+    "missionBody2": "Vi tror att de mest värdefulla insikterna kommer från dem som har byggt, drivit och förändrat verkliga system. Vår roll är att skapa sammanhangen där de insikterna kan delas.",
+    "valuesEyebrow": "Värderingar",
+    "valuesTitle": "Det vi vill stå för.",
+    "values": {
+      "openness": {
+        "title": "Öppenhet",
+        "body": "Vi delar både framgångar och misstag. Ärlighet skapar bättre lärande."
+      },
+      "quality": {
+        "title": "Kvalitet",
+        "body": "Innehåll väljs för sin relevans och substans, inte för sitt säljvärde."
+      },
+      "inclusion": {
+        "title": "Inkludering",
+        "body": "Två arbetsspråk och tillgängliga format, så att fler kan delta."
+      },
+      "independence": {
+        "title": "Oberoende",
+        "body": "Programmet styrs av deltagarnas behov, inte av enskilda leverantörer."
+      }
+    },
+    "formatsEyebrow": "Format",
+    "formatsTitle": "Fyra sätt att mötas.",
+    "formats": {
+      "conference": "Heldagar med en bred publik, föredrag och paneler.",
+      "workshop": "Mindre grupper som arbetar praktiskt med ett konkret problem.",
+      "seminar": "Kortare fördjupningar på eftermiddagar och kvällar.",
+      "roundtable": "Strukturerade samtal mellan erfarna ledare och praktiker."
+    },
+    "statusEyebrow": "Status",
+    "statusTitle": "Var vi befinner oss i dag.",
+    "statusBody": "Teknikbron är ännu inte en registrerad organisation. Följande steg återstår innan verksamheten kan starta:",
+    "statusSteps": {
+      "step1": "Formell registrering av organisationen",
+      "step2": "Bekräftelse av lokaler och datum",
+      "step3": "Inbjudan och bekräftelse av talare",
+      "step4": "Uppbyggnad av partnerskap i Sverige och internationellt"
+    }
+  },
+  "privacyPage": {
+    "title": "Integritetspolicy",
+    "lead": "Hur Teknikbron skulle hantera personuppgifter.",
+    "draftNotice": "Detta är ett utkast för demonstrationsändamål. Policyn måste granskas av en jurist och anpassas till den faktiska verksamheten innan publicering.",
+    "updated": "Senast uppdaterad",
+    "sections": {
+      "controller": {
+        "title": "Personuppgiftsansvarig",
+        "body": "Personuppgiftsansvarig blir den juridiska person som driver Teknikbron när organisationen har registrerats. Kontaktuppgifter publiceras här vid den tidpunkten."
+      },
+      "data": {
+        "title": "Vilka uppgifter vi behandlar",
+        "body": "När du kontaktar oss, prenumererar på nyhetsbrevet eller anmäler intresse för ett evenemang behandlar vi de uppgifter du själv lämnar: namn, e-postadress, organisation och ditt meddelande."
+      },
+      "purpose": {
+        "title": "Ändamål och rättslig grund",
+        "body": "Uppgifterna används för att besvara förfrågningar, administrera evenemang och skicka nyhetsbrev. Den rättsliga grunden är samtycke eller berättigat intresse enligt dataskyddsförordningen (GDPR)."
+      },
+      "retention": {
+        "title": "Lagringstid",
+        "body": "Uppgifter sparas inte längre än nödvändigt för ändamålet. Prenumerationer kan avslutas när som helst."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "body": "Webbplatsen använder i nuvarande version inga cookies och ingen spårning. Om analysverktyg läggs till kommer denna policy att uppdateras och samtycke att inhämtas."
+      },
+      "demo": {
+        "title": "Demonstrationsversionen",
+        "body": "I denna demonstrationsversion skickas eller lagras inga formulärdata. Formulären validerar endast inmatningen i webbläsaren."
+      },
+      "rights": {
+        "title": "Dina rättigheter",
+        "body": "Du har rätt att begära tillgång till, rättelse eller radering av dina uppgifter, att invända mot behandling och att lämna klagomål till Integritetsskyddsmyndigheten (IMY)."
+      }
+    }
+  },
+  "footer": {
+    "about": "Teknikbron är ett föreslaget koncept för professionella IT-seminarier, workshops och teknikkonferenser med internationellt kunskapsutbyte.",
+    "navigate": "Navigera",
+    "focus": "Fokusområden",
+    "contact": "Kontakt",
+    "language": "Språk",
+    "copyright": "© {year} Teknikbron. Demonstrationswebbplats.",
+    "placeholderNote": "Kontaktuppgifter är platshållare.",
+    "backToTop": "Till toppen",
+    "photoCredit": "Foton: Unsplash"
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "Sidan kunde inte hittas.",
+    "body": "Sidan du letar efter finns inte eller har flyttats.",
+    "cta": "Till startsidan"
+  },
+  "dayStrip": {
+    "eyebrow": "En dag med Teknikbron",
+    "title": "Så kan en konferensdag se ut.",
+    "lead": "Från morgonkaffe till kvällsmingel – en dag full av kunskap, samtal och nya kontakter.",
+    "note": "Illustrationsbilder från Unsplash. De visar inte Teknikbrons egna evenemang.",
+    "steps": {
+      "s1": {
+        "time": "08:30",
+        "title": "Registrering och frukost",
+        "body": "Hämta din badge, ta en kaffe och hälsa på de första kollegorna."
+      },
+      "s2": {
+        "time": "09:15",
+        "title": "Öppningsföredrag",
+        "body": "Dagens tema sätts av en erfaren praktiker på stora scenen."
+      },
+      "s3": {
+        "time": "10:30",
+        "title": "Föredrag och paneler",
+        "body": "Fallstudier och samtal där misstagen får lika stor plats som framgångarna."
+      },
+      "s4": {
+        "time": "12:15",
+        "title": "Lunch och nätverkande",
+        "body": "Långa bord och gott om tid för samtal mellan sessionerna."
+      },
+      "s5": {
+        "time": "13:30",
+        "title": "Workshops i små grupper",
+        "body": "Praktiskt arbete vid whiteboarden med egna och gemensamma problem."
+      },
+      "s6": {
+        "time": "17:00",
+        "title": "Kvällsmingel",
+        "body": "Dagen avslutas i en avslappnad miljö där nya samarbeten börjar."
+      }
+    }
+  },
+  "formatsSection": {
+    "eyebrow": "Format",
+    "title": "Fyra sätt att mötas.",
+    "lead": "Varje format har sin egen rytm – från stora scener till samtal runt ett bord.",
+    "cta": "Se evenemang"
+  },
+  "credits": {
+    "title": "Bilder",
+    "body": "Fotografierna på webbplatsen är illustrationsbilder från Unsplash och används enligt Unsplash-licensen. De visar inte Teknikbrons egna evenemang och ersätts med egna bilder när evenemangen har genomförts.",
+    "by": "Foto: {name}"
+  }
+}
